@@ -18,7 +18,7 @@ void addstudent(){
 	status=scanf("%d",&age[count]);
 	while((check=getchar())!= '\n' && check!=EOF){	}
 	
-	if( status==1 && age[count]>0){
+	if( status==1 && age[count]>0){ 
 		printf("you entered a valide age  \n");
 		break;
 	}
